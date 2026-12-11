@@ -6,7 +6,7 @@
 
 **Visual multi-agent topology studio, real-time execution visualizer, and two-way skill/MCP governance editor for Antigravity IDE & VS Code workspaces.**
 
-![Version](https://img.shields.io/badge/version-0.2.5-blue)
+![Version](https://img.shields.io/badge/version-0.2.7-blue)
 ![VS Code Engine](https://img.shields.io/badge/VS%20Code-%5E1.90.0-007ACC)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Offline First](https://img.shields.io/badge/CSP-Offline--First-14b8a6)
