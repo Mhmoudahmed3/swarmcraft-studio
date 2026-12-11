@@ -2,7 +2,7 @@
   "name": "swarmcraft-studio",
   "displayName": "Swarmcraft Studio",
   "description": "Interactive multi-agent topology studio, real-time execution visualizer, and two-way skill/MCP editor for Antigravity workspaces",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "publisher": "mhmoudahmed3",
   "icon": "media/logo.png",
   "license": "MIT",
