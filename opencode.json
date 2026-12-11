@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama (Local)",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "models": {
+        "moondream:latest": {
+          "name": "moondream:latest"
+        },
+        "qwen3.8-agent:latest": {
+          "name": "qwen3.8-agent:latest"
+        },
+        "qwen3.8:27b": {
+          "name": "qwen3.8:27b"
+        },
+        "qwen3.8:latest": {
+          "name": "qwen3.8:latest"
+        }
+      }
+    }
+  }
+}

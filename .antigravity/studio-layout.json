@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "grp-mxj1mpg7-814",
+      "title": "securty",
+      "color": "slate-blue",
+      "bounds": {
+        "x": 44,
+        "y": 428,
+        "width": 290,
+        "height": 177
+      }
+    },
+    {
+      "id": "grp-mxj1n4ox-638",
+      "title": "developing section",
+      "color": "emerald",
+      "bounds": {
+        "x": -176,
+        "y": 131,
+        "width": 774,
+        "height": 203
+      }
+    }
+  ],
+  "nodePositions": {
+    "architect-orchestrator": {
+      "x": 182.13,
+      "y": 50.64
+    },
+    "backend-worker": {
+      "x": 390.88,
+      "y": 232
+    },
+    "frontend-worker": {
+      "x": -22.84,
+      "y": 236.35
+    },
+    "security-auditor": {
+      "x": 194.05,
+      "y": 522.59
+    }
+  }
+}
