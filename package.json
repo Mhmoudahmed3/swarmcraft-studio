@@ -1,115 +1,115 @@
-﻿{
-    "name":  "swarmcraft-studio",
-    "displayName":  "Swarmcraft Studio",
-    "description":  "Interactive multi-agent topology studio, real-time execution visualizer, and two-way skill/MCP editor for Antigravity workspaces",
-    "version":  "0.2.7",
-    "publisher":  "antigravity",
-    "icon":  "media/logo.png",
-    "license":  "MIT",
-    "engines":  {
-                    "vscode":  "^1.90.0"
-                },
-    "main":  "./out/extension.js",
-    "categories":  [
-                       "Other",
-                       "Visualization"
-                   ],
-    "activationEvents":  [
-                             "onView:swarmcraftStudio.launcher",
-                             "onCommand:swarmcraftStudio.open",
-                             "onCommand:swarmcraftStudio.refresh",
-                             "onCommand:swarmcraftStudio.createAgent",
-                             "onCommand:swarmcraftStudio.fixAllMissingSkills"
-                         ],
-    "contributes":  {
-                        "viewsContainers":  {
-                                                "activitybar":  [
-                                                                    {
-                                                                        "id":  "swarmcraft-studio",
-                                                                        "title":  "Swarmcraft Studio",
-                                                                        "icon":  "media/activity-icon.svg"
-                                                                    }
-                                                                ]
-                                            },
-                        "views":  {
-                                      "swarmcraft-studio":  [
-                                                                {
-                                                                    "id":  "swarmcraftStudio.launcher",
-                                                                    "type":  "webview",
-                                                                    "name":  "Swarmcraft Studio"
-                                                                }
-                                                            ]
-                                  },
-                        "commands":  [
-                                         {
-                                             "command":  "swarmcraftStudio.open",
-                                             "title":  "Swarmcraft Studio: Open Studio"
-                                         },
-                                         {
-                                             "command":  "swarmcraftStudio.refresh",
-                                             "title":  "Swarmcraft Studio: Refresh Topology"
-                                         },
-                                         {
-                                             "command":  "swarmcraftStudio.createAgent",
-                                             "title":  "Swarmcraft Studio: New Agent"
-                                         },
-                                         {
-                                             "command":  "swarmcraftStudio.fixAllMissingSkills",
-                                             "title":  "Swarmcraft Studio: Fix All Missing Skills"
-                                         }
-                                     ],
-                        "configuration":  {
-                                              "title":  "Swarmcraft Studio",
-                                              "properties":  {
-                                                                 "swarmcraftStudio.defaultLayout":  {
-                                                                                                        "type":  "string",
-                                                                                                        "enum":  [
-                                                                                                                     "TB",
-                                                                                                                     "LR"
-                                                                                                                 ],
-                                                                                                        "default":  "TB",
-                                                                                                        "description":  "Default hierarchy layout direction (Top-Bottom or Left-Right)."
-                                                                                                    },
-                                                                 "swarmcraftStudio.agentsDirectory":  {
-                                                                                                          "type":  "string",
-                                                                                                          "default":  ".antigravity/agents",
-                                                                                                          "description":  "Preferred workspace-relative directory for agent definitions."
-                                                                                                      },
-                                                                 "swarmcraftStudio.skillsDirectory":  {
-                                                                                                          "type":  "string",
-                                                                                                          "default":  ".agents/skills",
-                                                                                                          "description":  "Preferred workspace-relative directory for scoped skills."
-                                                                                                      },
-                                                                 "swarmcraftStudio.liveViewerEnabled":  {
-                                                                                                            "type":  "boolean",
-                                                                                                            "default":  true,
-                                                                                                            "description":  "Enable the Real-Time Live Execution Viewer on the topology canvas by default."
-                                                                                                        }
-                                                             }
-                                          }
-                    },
-    "scripts":  {
-                    "copy-vendor":  "node scripts/copy-vendor.mjs",
-                    "compile":  "node scripts/copy-vendor.mjs \u0026\u0026 tsc -p ./",
-                    "watch":  "tsc -watch -p ./",
-                    "test":  "npm run compile \u0026\u0026 tsc -p tsconfig.test.json \u0026\u0026 node --test \"out-test/test/*.test.js\"",
-                    "vscode:prepublish":  "npm run compile"
-                },
-    "dependencies":  {
-                         "js-yaml":  "^4.1.0"
-                     },
-    "devDependencies":  {
-                            "@types/js-yaml":  "^4.0.9",
-                            "@types/node":  "^22.0.0",
-                            "@types/vscode":  "^1.90.0",
-                            "@vscode/vsce":  "^3.0.0",
-                            "cytoscape":  "^3.30.0",
-                            "cytoscape-dagre":  "^2.5.0",
-                            "dagre":  "^0.8.5",
-                            "typescript":  "^5.6.0"
-                        },
-    "repository":  {
-                       "type":  "git",
-                       "url":  "https://github.com/Mhmoudahmed3/swarmcraft-studio.git"
-                   }
+{
+  "name": "swarmcraft-studio",
+  "displayName": "Swarmcraft Studio",
+  "description": "Interactive multi-agent topology studio, real-time execution visualizer, and two-way skill/MCP editor for Antigravity workspaces",
+  "version": "0.2.7",
+  "publisher": "antigravity",
+  "icon": "media/logo.png",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "main": "./out/extension.js",
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "activationEvents": [
+    "onView:swarmcraftStudio.launcher",
+    "onCommand:swarmcraftStudio.open",
+    "onCommand:swarmcraftStudio.refresh",
+    "onCommand:swarmcraftStudio.createAgent",
+    "onCommand:swarmcraftStudio.fixAllMissingSkills"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "swarmcraft-studio",
+          "title": "Swarmcraft Studio",
+          "icon": "media/activity-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "swarmcraft-studio": [
+        {
+          "id": "swarmcraftStudio.launcher",
+          "type": "webview",
+          "name": "Swarmcraft Studio"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "swarmcraftStudio.open",
+        "title": "Swarmcraft Studio: Open Studio"
+      },
+      {
+        "command": "swarmcraftStudio.refresh",
+        "title": "Swarmcraft Studio: Refresh Topology"
+      },
+      {
+        "command": "swarmcraftStudio.createAgent",
+        "title": "Swarmcraft Studio: New Agent"
+      },
+      {
+        "command": "swarmcraftStudio.fixAllMissingSkills",
+        "title": "Swarmcraft Studio: Fix All Missing Skills"
+      }
+    ],
+    "configuration": {
+      "title": "Swarmcraft Studio",
+      "properties": {
+        "swarmcraftStudio.defaultLayout": {
+          "type": "string",
+          "enum": [
+            "TB",
+            "LR"
+          ],
+          "default": "TB",
+          "description": "Default hierarchy layout direction (Top-Bottom or Left-Right)."
+        },
+        "swarmcraftStudio.agentsDirectory": {
+          "type": "string",
+          "default": ".antigravity/agents",
+          "description": "Preferred workspace-relative directory for agent definitions."
+        },
+        "swarmcraftStudio.skillsDirectory": {
+          "type": "string",
+          "default": ".agents/skills",
+          "description": "Preferred workspace-relative directory for scoped skills."
+        },
+        "swarmcraftStudio.liveViewerEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable the Real-Time Live Execution Viewer on the topology canvas by default."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "copy-vendor": "node scripts/copy-vendor.mjs",
+    "compile": "node scripts/copy-vendor.mjs && tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "npm run compile && tsc -p tsconfig.test.json && node --test \"out-test/test/*.test.js\"",
+    "vscode:prepublish": "npm run compile"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^3.0.0",
+    "cytoscape": "^3.30.0",
+    "cytoscape-dagre": "^2.5.0",
+    "dagre": "^0.8.5",
+    "typescript": "^5.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mhmoudahmed3/swarmcraft-studio.git"
+  }
 }
